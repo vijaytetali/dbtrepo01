@@ -6,6 +6,7 @@
 }}
 
 with CTE_INDIASALES as(
-    select * from Session12.BRONZE.RAW_INDIASales
+    select orderid,orderdate
+    from Session12.BRONZE.RAW_INDIASales
 )
 select * from CTE_INDIASALES
